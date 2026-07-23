@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.8)
+project(ros2_cpp)
+add_executable(ros2_cpp_node ros2_cpp_node.cpp)
+
+find_package(rclcpp REQUIRED) #查找r对应的头文件和库文件
+#message(STATUS ${rclcpp_INCLUDE_DIRS}) #头文件以及依赖的头文件路径
+#message(STATUS ${rclcpp_LIBRARIES}) #库文件以及依赖的库文件路径
+
+target_include_directories(ros2_cpp_node PUBLIC ${rclcpp_INCLUDE_DIRS}) #给可执行文件添加头文件路径
+target_link_libraries(ros2_cpp_node ${rclcpp_LIBRARIES}) #给可执行文件添加库文件路径

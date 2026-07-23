@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /home/pc/ros2_learning -name \"executor.h\" 2>/dev/null | head -5)",
+      "Read(//home/pc/ros2_learning/**)"
+    ]
+  }
+}
